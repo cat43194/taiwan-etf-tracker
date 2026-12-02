@@ -96,6 +96,7 @@
     "3034": 454.5,
     "3036": 170.0,
     "3037": 759.0,
+    "3044": 522.0,
     "3045": 122.5,
     "3090": 116.0,
     "3149": 67.0,
@@ -218,8 +219,7 @@
     "8069": 123.0,
     "8299": 1770.0,
     "8358": 313.0,
-    "8415": 49.7,
-    "3044": 522.0
+    "8415": 49.7
   },
   "ex_events": [],
   "today": {
@@ -859,151 +859,151 @@
     },
     "00982A": {
       "name": "主動群益台灣強棒",
-      "holdings_date": "2026/12/01",
+      "holdings_date": "2026/12/02",
       "holdings": [
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "lots": 957,
-          "weight": 9.25
-        },
         {
           "code": "3105",
           "name": "穩懋",
           "lots": 7059,
-          "weight": 8.81
+          "weight": 9.45
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "lots": 957,
+          "weight": 8.92
         },
         {
           "code": "2330",
           "name": "台積電",
           "lots": 1609,
-          "weight": 8.52
+          "weight": 8.82
         },
         {
           "code": "6531",
           "name": "愛普",
           "lots": 4637,
-          "weight": 6.2
+          "weight": 6.05
         },
         {
           "code": "6139",
           "name": "亞翔",
           "lots": 4018,
-          "weight": 5.82
+          "weight": 5.76
         },
         {
           "code": "3491",
           "name": "昇達科",
           "lots": 1330,
-          "weight": 5.31
+          "weight": 5.16
         },
         {
           "code": "2383",
           "name": "台光電",
           "lots": 369,
-          "weight": 3.56
+          "weight": 3.66
         },
         {
           "code": "6223",
           "name": "旺矽",
           "lots": 301,
-          "weight": 3.32
+          "weight": 3.29
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "lots": 470,
-          "weight": 3.17
+          "weight": 3.16
         },
         {
           "code": "3008",
           "name": "大立光",
           "lots": 270,
-          "weight": 2.98
-        },
-        {
-          "code": "2059",
-          "name": "川湖",
-          "lots": 151,
-          "weight": 2.75
+          "weight": 2.82
         },
         {
           "code": "4958",
           "name": "臻鼎-KY",
           "lots": 2852,
-          "weight": 2.7
+          "weight": 2.76
+        },
+        {
+          "code": "2059",
+          "name": "川湖",
+          "lots": 151,
+          "weight": 2.57
         },
         {
           "code": "3711",
           "name": "日月光投控",
           "lots": 1888,
-          "weight": 2.5
+          "weight": 2.53
         },
         {
           "code": "6672",
           "name": "騰輝電子-KY",
           "lots": 2484,
-          "weight": 2.48
+          "weight": 2.49
         },
         {
           "code": "2368",
           "name": "金像電",
           "lots": 972,
-          "weight": 2.23
+          "weight": 2.12
         },
         {
           "code": "6239",
           "name": "力成",
           "lots": 4120,
-          "weight": 2.12
+          "weight": 2.11
         },
         {
           "code": "3044",
           "name": "健鼎",
           "lots": 1673,
-          "weight": 2.05
+          "weight": 2.07
         },
         {
           "code": "3231",
           "name": "緯創",
           "lots": 5096,
-          "weight": 1.98
-        },
-        {
-          "code": "6274",
-          "name": "台燿",
-          "lots": 911,
-          "weight": 1.74
+          "weight": 2.0
         },
         {
           "code": "6213",
           "name": "聯茂",
           "lots": 1453,
-          "weight": 1.62
+          "weight": 1.78
+        },
+        {
+          "code": "6274",
+          "name": "台燿",
+          "lots": 911,
+          "weight": 1.7
         },
         {
           "code": "7788",
           "name": "松川精密",
           "lots": 2810,
-          "weight": 1.52
-        },
-        {
-          "code": "7828",
-          "name": "創新服務",
-          "lots": 418,
-          "weight": 1.4
+          "weight": 1.43
         },
         {
           "code": "2455",
           "name": "全新",
           "lots": 1734,
-          "weight": 1.4
+          "weight": 1.39
+        },
+        {
+          "code": "7828",
+          "name": "創新服務",
+          "lots": 418,
+          "weight": 1.38
         },
         {
           "code": "2395",
           "name": "研華",
           "lots": 919,
-          "weight": 1.32
+          "weight": 1.33
         },
         {
           "code": "6285",
@@ -1012,15 +1012,15 @@
           "weight": 1.28
         },
         {
-          "code": "8016",
-          "name": "矽創",
-          "lots": 1972,
-          "weight": 1.15
-        },
-        {
           "code": "3702",
           "name": "大聯大",
           "lots": 6034,
+          "weight": 1.16
+        },
+        {
+          "code": "8016",
+          "name": "矽創",
+          "lots": 1972,
           "weight": 1.14
         },
         {
@@ -1030,16 +1030,16 @@
           "weight": 1.13
         },
         {
-          "code": "6510",
-          "name": "精測",
-          "lots": 150,
-          "weight": 1.0
-        },
-        {
           "code": "8996",
           "name": "高力",
           "lots": 382,
-          "weight": 0.99
+          "weight": 1.11
+        },
+        {
+          "code": "6510",
+          "name": "精測",
+          "lots": 150,
+          "weight": 0.96
         },
         {
           "code": "5536",
@@ -1057,7 +1057,7 @@
           "code": "6691",
           "name": "洋基工程",
           "lots": 586,
-          "weight": 0.75
+          "weight": 0.74
         },
         {
           "code": "6472",
@@ -1069,19 +1069,19 @@
           "code": "2377",
           "name": "微星",
           "lots": 2284,
-          "weight": 0.68
+          "weight": 0.69
         },
         {
           "code": "3028",
           "name": "增你強",
           "lots": 4982,
-          "weight": 0.64
+          "weight": 0.65
         },
         {
           "code": "4749",
           "name": "新應材",
           "lots": 343,
-          "weight": 0.56
+          "weight": 0.55
         },
         {
           "code": "2467",
@@ -1093,7 +1093,13 @@
           "code": "1785",
           "name": "光洋科",
           "lots": 2429,
-          "weight": 0.49
+          "weight": 0.48
+        },
+        {
+          "code": "2885",
+          "name": "元大金",
+          "lots": 2209,
+          "weight": 0.35
         },
         {
           "code": "2351",
@@ -1111,25 +1117,19 @@
           "code": "2451",
           "name": "創見",
           "lots": 584,
-          "weight": 0.34
+          "weight": 0.33
         },
         {
           "code": "2327",
           "name": "國巨",
           "lots": 366,
-          "weight": 0.33
-        },
-        {
-          "code": "2885",
-          "name": "元大金",
-          "lots": 2209,
-          "weight": 0.33
+          "weight": 0.32
         },
         {
           "code": "3661",
           "name": "世芯-KY",
           "lots": 33,
-          "weight": 0.32
+          "weight": 0.31
         },
         {
           "code": "2316",
@@ -1147,12 +1147,18 @@
           "code": "7722",
           "name": "LINEPAY",
           "lots": 101,
-          "weight": 0.05
+          "weight": 0.06
         },
         {
           "code": "6177",
           "name": "達麗",
           "lots": 191,
+          "weight": 0.02
+        },
+        {
+          "code": "3443",
+          "name": "創意",
+          "lots": 1,
           "weight": 0.02
         },
         {
@@ -1162,21 +1168,15 @@
           "weight": 0.01
         },
         {
-          "code": "3443",
-          "name": "創意",
-          "lots": 1,
-          "weight": 0.01
+          "code": "4441",
+          "name": "振大環球",
+          "lots": 2,
+          "weight": 0.0
         },
         {
           "code": "2886",
           "name": "兆豐金",
           "lots": 1,
-          "weight": 0.0
-        },
-        {
-          "code": "4441",
-          "name": "振大環球",
-          "lots": 2,
           "weight": 0.0
         },
         {
@@ -3945,229 +3945,229 @@
     },
     "00400A": {
       "name": "主動國泰動能高息",
-      "holdings_date": "2026/12/01",
+      "holdings_date": "2026/12/02",
       "holdings": [
         {
           "code": "2330",
           "name": "台積電",
           "lots": 1641,
-          "weight": 11.93
+          "weight": 12.63
         },
         {
           "code": "2454",
           "name": "聯發科",
           "lots": 567,
-          "weight": 7.52
+          "weight": 7.42
         },
         {
           "code": "2383",
           "name": "台光電",
           "lots": 467,
-          "weight": 6.18
+          "weight": 6.51
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "lots": 532,
-          "weight": 4.92
-        },
-        {
-          "code": "2059",
-          "name": "川湖",
-          "lots": 184,
-          "weight": 4.6
+          "weight": 5.02
         },
         {
           "code": "3653",
           "name": "健策",
           "lots": 258,
-          "weight": 4.36
+          "weight": 4.43
+        },
+        {
+          "code": "2059",
+          "name": "川湖",
+          "lots": 184,
+          "weight": 4.39
         },
         {
           "code": "3044",
           "name": "健鼎",
           "lots": 2489,
-          "weight": 4.19
+          "weight": 4.33
         },
         {
           "code": "3037",
           "name": "欣興",
           "lots": 1486,
-          "weight": 3.7
+          "weight": 3.76
         },
         {
           "code": "3661",
           "name": "世芯-KY",
           "lots": 272,
-          "weight": 3.67
-        },
-        {
-          "code": "3665",
-          "name": "貿聯-KY",
-          "lots": 559,
-          "weight": 3.25
+          "weight": 3.56
         },
         {
           "code": "6223",
           "name": "旺矽",
           "lots": 208,
-          "weight": 3.15
+          "weight": 3.19
         },
         {
-          "code": "2368",
-          "name": "金像電",
-          "lots": 898,
-          "weight": 2.83
+          "code": "3665",
+          "name": "貿聯-KY",
+          "lots": 559,
+          "weight": 3.16
         },
         {
           "code": "5274",
           "name": "信驊",
           "lots": 76,
-          "weight": 2.73
+          "weight": 2.84
         },
         {
-          "code": "6278",
-          "name": "台表科",
-          "lots": 3544,
-          "weight": 2.28
+          "code": "2368",
+          "name": "金像電",
+          "lots": 898,
+          "weight": 2.76
         },
         {
           "code": "2345",
           "name": "智邦",
           "lots": 425,
-          "weight": 2.24
+          "weight": 2.26
+        },
+        {
+          "code": "6278",
+          "name": "台表科",
+          "lots": 3544,
+          "weight": 2.26
         },
         {
           "code": "1303",
           "name": "南亞",
           "lots": 2009,
-          "weight": 1.71
+          "weight": 1.7
         },
         {
           "code": "2308",
           "name": "台達電",
           "lots": 447,
-          "weight": 1.66
+          "weight": 1.68
         },
         {
           "code": "3533",
           "name": "嘉澤",
           "lots": 296,
-          "weight": 1.55
+          "weight": 1.67
         },
         {
           "code": "3529",
           "name": "力旺",
           "lots": 204,
-          "weight": 1.47
+          "weight": 1.48
         },
         {
           "code": "2891",
           "name": "中信金",
           "lots": 6547,
-          "weight": 1.41
+          "weight": 1.45
         },
         {
           "code": "3711",
           "name": "日月光投控",
           "lots": 773,
-          "weight": 1.41
-        },
-        {
-          "code": "6488",
-          "name": "環球晶",
-          "lots": 645,
-          "weight": 1.27
+          "weight": 1.45
         },
         {
           "code": "3036",
           "name": "文曄",
           "lots": 2208,
-          "weight": 1.23
+          "weight": 1.25
         },
         {
           "code": "6187",
           "name": "萬潤",
           "lots": 449,
-          "weight": 1.2
+          "weight": 1.22
         },
         {
-          "code": "2449",
-          "name": "京元電子",
-          "lots": 1437,
-          "weight": 0.92
+          "code": "6488",
+          "name": "環球晶",
+          "lots": 645,
+          "weight": 1.21
         },
         {
           "code": "2301",
           "name": "光寶科",
           "lots": 1335,
-          "weight": 0.91
+          "weight": 0.93
+        },
+        {
+          "code": "2449",
+          "name": "京元電子",
+          "lots": 1437,
+          "weight": 0.93
         },
         {
           "code": "3231",
           "name": "緯創",
           "lots": 1614,
-          "weight": 0.86
-        },
-        {
-          "code": "2360",
-          "name": "致茂",
-          "lots": 200,
-          "weight": 0.82
-        },
-        {
-          "code": "2313",
-          "name": "華通",
-          "lots": 1107,
-          "weight": 0.79
+          "weight": 0.89
         },
         {
           "code": "3023",
           "name": "信邦",
           "lots": 900,
-          "weight": 0.79
+          "weight": 0.84
+        },
+        {
+          "code": "2360",
+          "name": "致茂",
+          "lots": 200,
+          "weight": 0.83
+        },
+        {
+          "code": "2313",
+          "name": "華通",
+          "lots": 1107,
+          "weight": 0.83
         },
         {
           "code": "7769",
           "name": "鴻勁",
           "lots": 69,
-          "weight": 0.79
-        },
-        {
-          "code": "6515",
-          "name": "穎崴",
-          "lots": 57,
-          "weight": 0.72
+          "weight": 0.78
         },
         {
           "code": "6285",
           "name": "啟碁",
           "lots": 1015,
-          "weight": 0.69
+          "weight": 0.71
         },
         {
           "code": "3081",
           "name": "聯亞",
           "lots": 126,
-          "weight": 0.67
+          "weight": 0.7
+        },
+        {
+          "code": "6515",
+          "name": "穎崴",
+          "lots": 57,
+          "weight": 0.69
         },
         {
           "code": "6805",
           "name": "富世達",
           "lots": 107,
-          "weight": 0.66
+          "weight": 0.65
         },
         {
           "code": "2881",
           "name": "富邦金",
           "lots": 1314,
-          "weight": 0.59
+          "weight": 0.6
         },
         {
           "code": "3702",
           "name": "大聯大",
           "lots": 1699,
-          "weight": 0.44
+          "weight": 0.46
         },
         {
           "code": "3596",
@@ -4179,31 +4179,31 @@
           "code": "3293",
           "name": "鈊象",
           "lots": 133,
-          "weight": 0.35
+          "weight": 0.36
         },
         {
           "code": "4958",
           "name": "臻鼎-KY",
           "lots": 257,
-          "weight": 0.33
+          "weight": 0.35
         },
         {
           "code": "2606",
           "name": "裕民",
           "lots": 1441,
-          "weight": 0.32
-        },
-        {
-          "code": "5434",
-          "name": "崇越",
-          "lots": 200,
-          "weight": 0.28
+          "weight": 0.33
         },
         {
           "code": "1477",
           "name": "聚陽",
           "lots": 347,
-          "weight": 0.27
+          "weight": 0.29
+        },
+        {
+          "code": "5434",
+          "name": "崇越",
+          "lots": 200,
+          "weight": 0.29
         },
         {
           "code": "3167",
@@ -4215,13 +4215,13 @@
           "code": "6271",
           "name": "同欣電",
           "lots": 340,
-          "weight": 0.24
+          "weight": 0.25
         },
         {
           "code": "6121",
           "name": "新普",
           "lots": 178,
-          "weight": 0.16
+          "weight": 0.17
         },
         {
           "code": "3264",
@@ -4245,7 +4245,7 @@
           "code": "2637",
           "name": "慧洋-KY",
           "lots": 286,
-          "weight": 0.08
+          "weight": 0.09
         },
         {
           "code": "1215",
@@ -4270,7 +4270,7 @@
       "non_stock_positions": [
         {
           "name": "台股期貨 2026/12(FITXN12.TF)",
-          "weight": 3.97,
+          "weight": 4.11,
           "shares": 150
         }
       ]
